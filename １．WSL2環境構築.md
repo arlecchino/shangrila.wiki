@@ -30,7 +30,7 @@
 ## シェルをfishに設定する
 1. fishのインストール
     ```
-    sudo apt-add-repository ppa:fish-shell/release-2
+    sudo apt-add-repository ppa:fish-shell/release-3
     sudo apt-get update
     sudo apt-get install fish
     ```
