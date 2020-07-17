@@ -37,7 +37,7 @@
     ```
 1. fisherのインストール
     ```
-    curl https://git.io/fisher --create-dirs -sLo ~/.config/fish/functions/fisher.fish
+    curl -Lo ~/.config/fish/functions/fisher.fish --create-dirs https://git.io/fisher
     ```
 1. agnosterのインストール
     ```
