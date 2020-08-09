@@ -21,6 +21,11 @@
     sudo apt upgrade
     sudo apt install git
     ```
+1. gpg設定
+    ```
+    sudo apt-get install dirmngr
+    curl https://origin-download.mono-project.com/repo/xamarin.gpg | sudo apt-key add -
+    ```
 1. ssh鍵の生成
     ```
     ssh-keygen -t rsa -b 4096 -C "メールアドレス"
