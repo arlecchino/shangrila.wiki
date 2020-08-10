@@ -14,17 +14,36 @@
 
 1. MicrosoftストアからWSL用Ubuntuをインストールする。
 
-## Gitインストール
-1. aptからgitをインストールする
+## 開発ツールインストール
+1. aptからインストールする
     ```
-    sudo apt update
-    sudo apt upgrade
-    sudo apt install git
-    ```
-1. gpg設定
-    ```
-    sudo apt-get install dirmngr
-    curl https://origin-download.mono-project.com/repo/xamarin.gpg | sudo apt-key add -
+    # Linuxシステムアップデート
+    sudo apt update && sudo apt upgrade -y
+
+    # Linuxbew の動作に必要な curl, git, ruby をインストール
+    ## openjdk は android 開発を行う時など必要になるタイミングが多いため一応インストールしている
+    ## zlib1g-dev, libssl-dev, libbz2-dev, libsqlite3-dev, libffi-dev は Python ビルドに必要
+    ## add-apt-repository コマンドを使うために software-properties-common もインストールしておく
+    ## https通信を可能にするために apt-transport-https, ca-certificates もインストールしておく
+    sudo apt install -y vim curl git ruby openjdk-14-jdk \
+        zlib1g-dev libssl-dev libbz2-dev libsqlite3-dev libffi-dev \
+        software-properties-common apt-transport-https ca-certificates
+
+    # Linuxbrew (Linux版の Homebrew パッケージマネージャ) 導入
+    ## Linuxbrew を使うことで最新の開発ツール等を導入しやすくなる
+    sh -c "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install.sh)"
+    ## PATHを通す
+    echo 'export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"' >> ~/.bashrc
+    source ~/.bashrc
+
+    ## Linuxbrew をアンインストールする場合
+    # $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
+    ## 残ってしまった場合は直接ディレクトリ削除
+    # $ sudo rm -rf /home/linuxbrew/
+
+    # Linuxbrew で各種開発ツールを導入
+    ## curl や git などは、最新版を使う方が良いため、改めて Linuxbrew で導入しなおす
+    brew install curl git wget gcc zlib libzip bzip2 readline openssl pkg-config autoconf
     ```
 1. ssh鍵の生成
     ```
