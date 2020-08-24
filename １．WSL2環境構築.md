@@ -47,7 +47,7 @@
     ```
 1. agnosterのインストール
     ```
-    fisher add oh-my-fish/theme-agnoster
+    fisher add oh-my-fish/theme-bobthefish
     ```
 1. Powerline fontのインストール
     ```
