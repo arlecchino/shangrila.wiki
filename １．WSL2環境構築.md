@@ -23,7 +23,7 @@
     # Linuxbew の動作に必要な curl, gitをインストール
     ## add-apt-repository コマンドを使うために software-properties-common もインストールしておく
     ## https通信を可能にするために apt-transport-https, ca-certificates もインストールしておく
-    sudo apt install -y vim curl git gcc make \
+    sudo apt install -y vim curl git gcc make zip \
         software-properties-common apt-transport-https ca-certificates
 
 1. ssh鍵の生成
