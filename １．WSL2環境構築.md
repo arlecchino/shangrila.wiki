@@ -26,10 +26,12 @@
     sudo apt install -y vim curl git gcc make zip openssl libssl-dev libbz2-dev libreadline-dev libsqlite3-dev \
         software-properties-common apt-transport-https ca-certificates
 
-1. ssh鍵の生成
+1. github登録用にssh鍵を生成
     ```
     ssh-keygen -t rsa -b 4096 -C "メールアドレス"
-    sudo chmod 600 ~/.ssh/id_rsa
+    mkdir github
+    mv ~/.ssh/id_rsa* ~/.ssh/github/
+    sudo chmod 600 ~/.ssh/github/id_rsa
     ```
 
 ## シェルをfishに設定する
