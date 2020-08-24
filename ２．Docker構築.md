@@ -10,14 +10,3 @@
 
     # 現行ユーザをdockerグループに所属させる
     sudo gpasswd -a $USER docker
-
-    # dockerデーモンを再起動する (CentOS7の場合)
-    sudo systemctl restart docker
-    ```
-
-## docker-composeのインストール
-1. 以下を実行する
-    ```
-    sudo curl -L "https://github.com/docker/compose/releases/download/1.25.0/docker-compose-(uname -s)-(uname -m)" -o /usr/local/bin/docker-compose
-    sudo chmod +x /usr/local/bin/docker-compose
-    ```
