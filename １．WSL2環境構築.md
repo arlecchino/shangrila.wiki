@@ -20,7 +20,7 @@
     # Linuxシステムアップデート
     sudo apt update && sudo apt upgrade -y
 
-    # Linuxbew の動作に必要な curl, gitをインストール
+    # curl, git, zipをインストール
     ## add-apt-repository コマンドを使うために software-properties-common もインストールしておく
     ## https通信を可能にするために apt-transport-https, ca-certificates もインストールしておく
     sudo apt install -y vim curl git gcc make zip \
