@@ -23,8 +23,7 @@
     # curl, git, zipをインストール
     ## add-apt-repository コマンドを使うために software-properties-common もインストールしておく
     ## https通信を可能にするために apt-transport-https, ca-certificates もインストールしておく
-    sudo apt install -y vim curl git gcc make zip openssl libssl-dev libbz2-dev zlib1g-dev libreadline-dev libsqlite3-dev \
-        software-properties-common apt-transport-https ca-certificates
+    sudo apt install -y vim curl git gcc make zip openssl libssl-dev libbz2-dev zlib1g-dev libreadline-dev libsqlite3-dev software-properties-common apt-transport-https ca-certificates
 
 1. github登録用にssh鍵を生成
     ```
