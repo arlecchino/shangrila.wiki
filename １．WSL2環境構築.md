@@ -28,7 +28,7 @@
 1. github登録用にssh鍵を生成
     ```
     ssh-keygen -t rsa -b 4096 -C "メールアドレス"
-    mkdir github
+    mkdir ~/.ssh/github
     mv ~/.ssh/id_rsa* ~/.ssh/github/
     sudo chmod 600 ~/.ssh/github/id_rsa
     ```
