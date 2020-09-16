@@ -46,7 +46,7 @@
     ```
     curl -Lo ~/.config/fish/functions/fisher.fish --create-dirs https://git.io/fisher
     ```
-1. agnosterのインストール
+1. Fishテーマのインストール
     ```
     fisher add oh-my-fish/theme-bobthefish
     ```
